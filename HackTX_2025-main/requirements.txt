@@ -1,0 +1,36 @@
+# AutoPCB - AI-powered PCB layout generator
+# Core dependencies
+
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# AI/ML dependencies
+google-generativeai==0.3.2
+typing-extensions==4.8.0
+
+# File handling and utilities
+python-dotenv==1.0.0
+
+# Development dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+
+# Optional: For enhanced file parsing
+lxml==4.9.3
+beautifulsoup4==4.12.2
+
+# Optional: For better error handling and logging
+loguru==0.7.2
+
+# KiCad Python API
+# Note: These need to be installed separately as they're part of KiCad installation
+# pcbnew (comes with KiCad)
+# wxPython (comes with KiCad)
+# 
+# For Windows: Install KiCad from https://www.kicad.org/download/
+# For macOS: brew install kicad
+# For Linux: sudo apt install kicad kicad-libraries

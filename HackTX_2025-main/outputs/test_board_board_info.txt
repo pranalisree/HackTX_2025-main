@@ -1,0 +1,66 @@
+PCB Board: test_board
+==================================================
+
+Components (6):
+------------------------------
+  U: TLV2372 ()
+    Default Footprint: Package_TO_SOT_SMD:SOT-23
+  J: Conn_Coaxial ()
+    Default Footprint: Capacitor_SMD:C_0805_2012Metric
+  TP: TestPoint ()
+    Default Footprint: Package_TO_SOT_SMD:SOT-23
+  C: C ()
+    Default Footprint: Capacitor_SMD:C_0805_2012Metric
+  RV: R_Potentiometer_Trim_US ()
+    Default Footprint: Resistor_SMD:R_0805_2012Metric
+  R: R_US ()
+    Default Footprint: Resistor_SMD:R_0805_2012Metric
+
+Nets (16):
+------------------------------
+  VDD (Code: 1)
+    Type: Label
+  GND (Code: 2)
+    Type: Label
+  GND (Code: 3)
+    Type: Label
+  SIG_IN (Code: 4)
+    Type: Label
+  GND (Code: 5)
+    Type: Label
+  VDD (Code: 6)
+    Type: Label
+  V- (Code: 7)
+    Type: Label
+  SIG_IN (Code: 8)
+    Type: Label
+  Vout (Code: 9)
+    Type: Label
+  V- (Code: 10)
+    Type: Label
+  GND (Code: 11)
+    Type: Label
+  Vout (Code: 12)
+    Type: Label
+  GND (Code: 13)
+    Type: Label
+  Net-14 (Code: 14)
+    Type: Junction
+  Net-15 (Code: 15)
+    Type: Junction
+  Net-16 (Code: 16)
+    Type: Junction
+
+Footprint Suggestions:
+------------------------------
+  R1: Resistor_SMD:R_0805_2012Metric
+  C1: Capacitor_SMD:C_0805_2012Metric
+  U1: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+
+Note: This is a text representation because KiCad Python modules are not available.
+To generate actual PCB files, install KiCad and its Python bindings.
+
+Installation instructions:
+1. Install KiCad from https://kicad.org/download/
+2. Ensure Python bindings are installed
+3. Restart the application

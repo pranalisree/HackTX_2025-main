@@ -1,0 +1,24 @@
+# Example KiCad Netlist for Testing AutoPCB
+# This is a simple netlist file that can be used to test the AutoPCB functionality
+
+(export (version D)
+  (design
+    (source "example.sch")
+    (date "2024-01-01")
+    (tool "AutoPCB")
+    (comment "Simple test circuit with resistor and capacitor")
+  )
+  (components
+    (comp (ref "R1") (value "10k") (footprint "Resistor_SMD:R_0603") (datasheet "") (tstamp "1234567890") (at 0 0) (path "") (libsource (lib "Device") (part "R") (description "Resistor")))
+    (comp (ref "C1") (value "100nF") (footprint "Capacitor_SMD:C_0603") (datasheet "") (tstamp "1234567891") (at 0 0) (path "") (libsource (lib "Device") (part "C") (description "Capacitor")))
+    (comp (ref "U1") (value "LM358") (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm") (datasheet "") (tstamp "1234567892") (at 0 0) (path "") (libsource (lib "Device") (part "OpAmp") (description "Operational Amplifier")))
+    (comp (ref "LED1") (value "Red") (footprint "LED_SMD:LED_0603") (datasheet "") (tstamp "1234567893") (at 0 0) (path "") (libsource (lib "Device") (part "LED") (description "Light Emitting Diode")))
+  )
+  (nets
+    (net (code 1) (name "GND") (node (ref "R1") (pin "1")) (node (ref "C1") (pin "1")) (node (ref "U1") (pin "4")) (node (ref "LED1") (pin "2")))
+    (net (code 2) (name "VCC") (node (ref "R1") (pin "2")) (node (ref "C1") (pin "2")) (node (ref "U1") (pin "8")) (node (ref "LED1") (pin "1")))
+    (net (code 3) (name "IN+") (node (ref "U1") (pin "3")))
+    (net (code 4) (name "IN-") (node (ref "U1") (pin "2")))
+    (net (code 5) (name "OUT") (node (ref "U1") (pin "1")))
+  )
+)

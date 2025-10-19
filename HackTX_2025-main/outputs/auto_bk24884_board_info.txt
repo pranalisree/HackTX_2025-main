@@ -1,0 +1,139 @@
+PCB Board: auto_bk24884
+==================================================
+
+Components (57):
+------------------------------
+  H4: ~ (ECE319K:MountingHole)
+    Footprint: ECE319K:MountingHole_4_40
+  U1: Adafruit ST7735R (ECE319K:Adafruit_ST7735R)
+    Footprint: ECE319K:adafruit_st7735r
+  JP1: TExaS (ECE319K:Jumper_3_Open)
+    Footprint: ECE319K:PinHeader_1x03_P2.54mm_Vertical
+  JP1: TExaS (ECE319K:Jumper_3_Open)
+    Footprint: ECE319K:PinHeader_1x03_P2.54mm_Vertical
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  D3: LED (ECE319K:LED)
+    Footprint: ECE319K:LED_D5.0mm
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  #PWR06: GND (power:GND)
+  SW2: LEFT (ECE319K:SW_Push)
+    Footprint: ECE319K:SW_PUSH_6mm
+  JP1: TExaS (ECE319K:Jumper_3_Open)
+    Footprint: ECE319K:PinHeader_1x03_P2.54mm_Vertical
+  U2: LP-MSPM0G3507 (ECE319K:LP-MSPM0G3507)
+    Footprint: ECE319K:ti_LP_MSPM0G3507
+  U3: MCP34119P (ECE319K:MCP34119P)
+    Footprint: ECE319K:DIP-8_W7.62mm_LongPads
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  #PWR03: +3V3 (power:+3V3)
+  D3: LED (ECE319K:LED)
+    Footprint: ECE319K:LED_D5.0mm
+  #PWR06: GND (power:GND)
+  #PWR0105: +5V (power:+5V)
+  D3: LED (ECE319K:LED)
+    Footprint: ECE319K:LED_D5.0mm
+  #PWR06: GND (power:GND)
+  JP1: TExaS (ECE319K:Jumper_3_Open)
+    Footprint: ECE319K:PinHeader_1x03_P2.54mm_Vertical
+  J2: Speaker (ECE319K:Speaker)
+    Footprint: ECE319K:PinHeader_1x02_P2.54mm_Vertical
+  SW2: LEFT (ECE319K:SW_Push)
+    Footprint: ECE319K:SW_PUSH_6mm
+  U4: HiLetGo_ST7735R (ECE319K:HiLetGo_ST7735R)
+    Footprint: ECE319K:hiletgo_st7735r
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  J3: UART1 (ECE319K:Header_3)
+    Footprint: ECE319K:PinHeader_1x03_P2.54mm_Vertical
+  J6: GND (ECE319K:Testpoint)
+    Footprint: ECE319K:Testpoint_1x02_P2.54mm
+  H4: ~ (ECE319K:MountingHole)
+    Footprint: ECE319K:MountingHole_4_40
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  RV1: PTA2043 (ECE319K:PTA2043pot)
+    Footprint: ECE319K:PTA2043pot
+  #PWR06: GND (power:GND)
+  H4: ~ (ECE319K:MountingHole)
+    Footprint: ECE319K:MountingHole_4_40
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  H4: ~ (ECE319K:MountingHole)
+    Footprint: ECE319K:MountingHole_4_40
+  SW2: LEFT (ECE319K:SW_Push)
+    Footprint: ECE319K:SW_PUSH_6mm
+  #PWR03: +3V3 (power:+3V3)
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  J6: GND (ECE319K:Testpoint)
+    Footprint: ECE319K:Testpoint_1x02_P2.54mm
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  C3: 0.1uF (ECE319K:C)
+    Footprint: ECE319K:C_Axial_200mil
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  #PWR06: GND (power:GND)
+  C1: 1uF (ECE319K:C_Polarized)
+    Footprint: ECE319K:CP_Radial_Tantal200mil
+  C1: 1uF (ECE319K:C_Polarized)
+    Footprint: ECE319K:CP_Radial_Tantal200mil
+  J1: AudioJack (ECE319K:HeadphoneJack)
+    Footprint: ECE319K:Jack_3.5mm_CUI_SJ1-3523N_Horizontal
+  #PWR03: +3V3 (power:+3V3)
+  J5: Joystick (ECE319K:Joystick_Sparkfun_COM-09032)
+    Footprint: ECE319K:SparkfunJoystick
+  SW2: LEFT (ECE319K:SW_Push)
+    Footprint: ECE319K:SW_PUSH_6mm
+  J6: GND (ECE319K:Testpoint)
+    Footprint: ECE319K:Testpoint_1x02_P2.54mm
+  J6: GND (ECE319K:Testpoint)
+    Footprint: ECE319K:Testpoint_1x02_P2.54mm
+  R7: 1.5k (ECE319K:R_0.125W)
+    Footprint: ECE319K:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+
+Nets (0):
+------------------------------
+
+Footprint Suggestions:
+------------------------------
+  H4: Capacitor_SMD:C_0603
+  U1: Capacitor_SMD:C_0603
+  JP1: Capacitor_SMD:C_0603
+  R7: Capacitor_SMD:C_0603
+  D3: Capacitor_SMD:C_0603
+  #PWR06: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  SW2: Capacitor_SMD:C_0603
+  U2: Capacitor_SMD:C_0603
+  U3: Capacitor_SMD:C_0603
+  #PWR03: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  #PWR0105: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  J2: Capacitor_SMD:C_0603
+  U4: Capacitor_SMD:C_0603
+  J3: Capacitor_SMD:C_0603
+  J6: Capacitor_SMD:C_0603
+  RV1: Capacitor_SMD:C_0603
+  C3: Capacitor_SMD:C_0603
+  C1: Capacitor_SMD:C_0603
+  J1: Capacitor_SMD:C_0603
+  J5: Capacitor_SMD:C_0603
+
+Note: This is a text representation because KiCad Python modules are not available.
+To generate actual PCB files, install KiCad and its Python bindings.
